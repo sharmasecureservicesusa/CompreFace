@@ -1,10 +1,6 @@
 name: Statistics to s3 master
 
-on:
-  schedule: 
-    # runs once a every day
-    - cron: "00 8 * * *"
-    
+on: workflow_dispatch
 jobs:
   traffic:
     runs-on: ubuntu-latest
